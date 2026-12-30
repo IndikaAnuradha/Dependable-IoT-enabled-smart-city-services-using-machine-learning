@@ -97,8 +97,7 @@ The proposal received an evaluation score of **5/7**, as reported by the applica
 
 ## Repository scope
 
-This public-facing portfolio summary is based on the DEDICATE project description prepared in 2019. The original application, internal administrative details, personal contact information, source code and datasets are not included. Figure 1.1 is reproduced from the supplied proposal for documentation of the research concept.
-
+This public-facing portfolio summary is based on the DEDICATE project description prepared in 2019. The original application, internal administrative details, personal contact information, source code and datasets are not included. 
 ## Research areas
 
 `dependability` · `iot` · `smart-cities` · `resilience` · `reliability-engineering` · `markov-models` · `petri-nets` · `machine-learning` · `fault-tolerance` · `5g` · `research-proposal`
