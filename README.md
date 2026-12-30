@@ -38,7 +38,7 @@ A central research question was how to jointly assess and improve these attribut
 
 ## Proposed dependability framework
 
-![Figure 1.1 — DEDICATE's proposed framework for improving dependability in IoT smart-city applications](figures/figure-1-1-dedicate.png)
+![Figure 1.1 — DEDICATE's proposed framework for improving dependability in IoT smart-city applications](figure-1-1-dedicate.png)
 
 *Figure 1.1. Overview of DEDICATE: Proposed Dependability Framework for IoT Smart City Applications. Extracted from the original 2019 project description (page 3).*
 
