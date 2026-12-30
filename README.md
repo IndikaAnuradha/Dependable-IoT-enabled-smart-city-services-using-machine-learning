@@ -21,7 +21,6 @@ A competitive research proposal submitted to the **Research Council of Norway (R
 | Proposed research partners | Simula Research Laboratory (Norway); Universitat Politècnica de València (Spain) |
 | Planned duration | 42 months |
 | Evaluation score | 5 out of 7 (reported by the applicant) |
-| Funding status | Not selected for funding |
 
 ## Research motivation
 
